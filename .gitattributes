@@ -1,0 +1,4 @@
+# Set default behavior, in case users don't have core.autocrlf set.
+* text=auto
+
+# Force specific files to always have LF line endings on checkout.
